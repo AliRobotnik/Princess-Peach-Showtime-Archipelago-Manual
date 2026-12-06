@@ -10,7 +10,7 @@ This is a manual apworld for Princess Peach: Showtime! for Archipelago. Level or
 
 - 10 Ensembles to allow Peach to enter plays (if Peach has not received an Ensemble she cannot enter any portion of a play where she is seen wearing the ensemble. She can enter and collect checks in parts of plays where she is still in her standard dress)
 
-- Elevator (can be used to fast travel across floors
+- Elevator (can be used to fast travel across floors)
 
 - Heart Charm (can be grabbed from theet on 1st floor to grant 3 extra health)
 
