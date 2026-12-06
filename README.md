@@ -1,7 +1,7 @@
 # Princess-Peach-Showtime-Archipelago-Manual
 Princess Peach: Showtime! Archipelago Manual Randomizer
 
-This os a manual apworld for Princess Peach: Showtime! for Archipelago. Level order is randomzied and Peach's ensembles, Sparkle Gems, and other items are in the item pool and collecting Sparkle Gems and other items grant checks
+This is a manual apworld for Princess Peach: Showtime! for Archipelago. Level order is randomzied and Peach's ensembles, Sparkle Gems, and other items are in the item pool and collecting Sparkle Gems and other items grant checks
 
 ## General Items You Can Receive
 - 235 Sparkle Gems
